@@ -1,5 +1,6 @@
 # first-gltf-glb
 简单的小vue项目，用于gltf模型和glb模型相互转换
+新版本：见根目录下的新App.vue用于跟换src/App.vue。更新了载入模型后位置固定在远点而不是由模型数据确定
 # 项目依赖说明
 
 本项目是一个基于 Vue 3 和 Three.js 的 glTF / GLB 模型预览与格式转换工具。
